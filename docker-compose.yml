@@ -1,0 +1,6 @@
+services:
+  cmake-ubuntu:
+    image: ariolajohncarlo/cmake:3.28.3-ubuntu
+    build:
+      context: .
+      dockerfile: ubuntu/Dockerfile
